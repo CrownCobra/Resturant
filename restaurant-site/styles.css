@@ -1,0 +1,58 @@
+.custom-nav {
+  background: linear-gradient(90deg, #ff512f, #dd2476); /* bright orange → pink */
+}
+
+/* Navbar links */
+.custom-nav .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.custom-nav .nav-link:hover {
+  color: #ffe066 !important; /* soft yellow on hover */
+  transform: translateY(-2px);
+}
+
+/* Active link */
+.custom-nav .nav-link.active {
+  color: #ffe066 !important;
+  border-bottom: 2px solid #ffe066;
+}
+
+/* Brand styling */
+.custom-nav .navbar-brand {
+  font-family: 'Georgia', serif;
+  letter-spacing: 1px;
+  color: #fff !important;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') no-repeat center center;
+  background-size: cover;
+  min-height: 80vh; /* adjust height */
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.sub-hero{
+  background-image: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), 
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2000&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+}
+
